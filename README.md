@@ -1,5 +1,11 @@
 # Kakeibo — the Tanaka Household Budget Book
 
+[![make.fun bounty](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/5himq/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/5himq/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+
+An entry for make.fun's [Make the best household budget site](https://make.fun/bounty/best-household-budget-site-20261126-1457) bounty.
+
 An original household budget site, built as plain static files under `app/` (no build
 step, no network requests — it runs offline from its own files, on a desktop and on a
 phone). Open `app/index.html` in a browser, or serve it with `node serve.ts`.
