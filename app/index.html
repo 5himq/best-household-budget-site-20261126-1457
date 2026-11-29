@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kakeibo — the Tanaka Household Budget Book</title>
+<meta name="description" content="Kakeibo is a household budget book for the Tanaka family: income and spending, category budgets, savings goals and monthly bills, kept in one calm ledger that works offline.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark">家</span>
+    <span class="brand-text">
+      <strong>Kakeibo</strong>
+      <small>The Tanaka household budget book</small>
+    </span>
+  </a>
+  <div class="month-switch" role="group" aria-label="Choose month">
+    <button id="month-prev" class="icon-btn" aria-label="Previous month">‹</button>
+    <span id="month-label">November 2026</span>
+    <button id="month-next" class="icon-btn" aria-label="Next month">›</button>
+  </div>
+  <button id="add-entry" class="primary-btn">＋ Add entry</button>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#/" data-route="">Dashboard</a>
+  <a href="#/transactions" data-route="transactions">Transactions</a>
+  <a href="#/budgets" data-route="budgets">Budgets</a>
+  <a href="#/goals" data-route="goals">Savings goals</a>
+  <a href="#/bills" data-route="bills">Monthly bills</a>
+  <a href="#/report" data-route="report">Report</a>
+</nav>
+
+<main id="view" class="view"></main>
+
+<footer class="foot">
+  <p>Kakeibo keeps this household's books on this device only — no account, no network.
+  Figures are the Tanaka family's real ledger for October–November 2026.</p>
+</footer>
+
+<div id="modal-backdrop" class="backdrop" hidden>
+  <form id="entry-form" class="modal" aria-label="Add or edit an entry">
+    <h2 id="form-title">Add an entry</h2>
+    <div class="seg" role="group" aria-label="Entry kind">
+      <label><input type="radio" name="kind" value="out" checked> Expense</label>
+      <label><input type="radio" name="kind" value="in"> Income</label>
+    </div>
+    <label>Date <input type="date" id="f-date" required></label>
+    <label>Category <select id="f-cat"></select></label>
+    <label>Note <input type="text" id="f-note" maxlength="60" placeholder="e.g. Weekly shop — OK Store" required></label>
+    <label>Amount (¥) <input type="number" id="f-amount" min="1" step="1" placeholder="e.g. 8500" required></label>
+    <div class="modal-actions">
+      <button type="button" id="f-cancel" class="ghost-btn">Cancel</button>
+      <button type="button" id="f-delete" class="danger-btn" hidden>Delete</button>
+      <button type="submit" class="primary-btn">Save entry</button>
+    </div>
+  </form>
+</div>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
